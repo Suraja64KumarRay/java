@@ -1,3 +1,8 @@
+// Subarray : A subarray contains continuous elements from the original array.
+// Subsequence : A subsequence contains elements in their original relative order, but the elements do not need to be continuous.
+// For an array of size n :-
+//   Number of non-empty subarrays: ( n (n + 1) / 2 )
+//   Number of subsequences: ( 2^n - 1 )
 public class Max_SubArr_Sum {
     public static void main(String[] args) {
         int[] arr = {-2, 1, -3, 4, -1, 2, 1, -5, 4};

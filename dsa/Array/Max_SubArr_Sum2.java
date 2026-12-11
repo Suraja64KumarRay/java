@@ -1,4 +1,4 @@
-public class Max_SubArr_Sum2 {
+public class Max_SubArr_Sum2 {   // Kadane Algorithm
      // At every index, we have two choices:
     // 1. Start a new subarray from the current element.
    // 2. Extend the previous subarray by adding the current element.
