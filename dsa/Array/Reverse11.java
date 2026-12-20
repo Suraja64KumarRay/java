@@ -1,4 +1,4 @@
-public class Reverse1 {
+public class Reverse11 {
     public static void main(String[] args) {
         int[] arr = {34,54,76,5,23,12};
 
